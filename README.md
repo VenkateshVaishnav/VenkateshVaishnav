@@ -1,21 +1,139 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Venkatesh Vaishnav
-===========================================================================================================================================
+<h1 align="center">Hi 👋, I'm Venkatesh Vaishnav</h1>
+<h3 align="center">Machine Learning Engineer | Generative AI & RAG Developer</h3>
 
-Machine Learning Engineer | Python | Supervised Learning | Time-Series Forecasting | Model Evaluation | Statistical Analysis
-----------------------------------------------------------------------------------------------------------------------------
-
-Machine Learning Engineer with experience building predictive models using Python and Scikit￾learn. Developed ARIMA and SARIMA forecasting models on 10,000+ records, improving accuracy
-
-by up to 22% and reducing forecast error (RMSE). Automated data pipelines and engineered ML￾ready datasets during internship at Nexkites.
-
-* 🌍  I'm based in Pune, Maharashtra
-* ✉️  You can contact me at [vaishnavvenkatesh300@gmail.com](mailto:vaishnavvenkatesh300@gmail.com)
-* 🧠  I'm currently learning 🚀 Currently Learning: - Advanced Machine Learning (Ensemble Methods, XGBoost, LightGBM) - Model Deployment (FastAPI, Docker) - MLOps (CI/CD for ML, MLflow, Model Versioning) - System Design for ML Applications - Deep Learning Fundamentals (PyTorch)
-
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" title="Firebase" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" alt="PyTorch" title="PyTorch" width="36" height="36" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36" /></a><a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored-dark.svg" alt="Hugging Face" title="Hugging Face" width="36" height="36" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Machine+Learning+Engineer;Generative+AI+Developer;RAG+Systems+Builder;LangChain+%7C+FAISS+%7C+LLMs;Python+Developer&center=true&width=500&height=45">
 </p>
 
-### Socials
+---
 
-<p align="left"> <a href="https://www.github.com/https://github.com/VenkateshVaishnav" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/venkatesh-vaishnav-1701m/https://www.linkedin.com/in/venkatesh-vaishnav-1701m/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
+## 🚀 About Me
+
+- 🔭 Currently building **Generative AI & RAG Applications**
+- 🧠 Interested in **LLMs, Semantic Search, Multi-Agent AI Systems**
+- 💡 Skilled in **Python, LangChain, FAISS, HuggingFace, Streamlit**
+- 📊 Experience with **Time-Series Forecasting & ML Pipelines**
+- 🌱 Currently learning:
+  - Advanced Machine Learning
+  - MLOps
+  - FastAPI
+  - Docker
+  - PyTorch
+  - CI/CD for ML
+- 📍 Pune, Maharashtra
+- 📫 Reach me at: **vaishnavvenkatesh300@gmail.com**
+
+---
+
+# 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,docker,git,github,vscode,mysql,firebase" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,fastapi,flask,streamlit" />
+</p>
+
+---
+
+# 🤖 AI / ML Expertise
+
+- Machine Learning
+- Generative AI
+- Retrieval-Augmented Generation (RAG)
+- Semantic Search
+- Prompt Engineering
+- Time-Series Forecasting
+- Feature Engineering
+- Model Evaluation
+- Data Cleaning & EDA
+- Cross Validation
+
+---
+
+# 🚀 Featured Projects
+
+## 🧠 Resume Job Matcher
+> AI-powered Resume & Job Matching System using RAG + LLMs
+
+### Tech Used:
+- Python
+- FAISS
+- LangChain
+- Sentence Transformers
+- Groq API
+- Streamlit
+
+### Features:
+- Semantic Resume Matching
+- AI Match Score
+- Intelligent Skill Extraction
+- Real-Time Recommendation System
+
+---
+
+## 📚 Autonomous AI Research Assistant
+> Multi-Agent RAG System for intelligent document analysis
+
+### Tech Used:
+- LangChain
+- FAISS
+- Ollama
+- HuggingFace
+- Streamlit
+
+### Features:
+- Multi-Agent Architecture
+- PDF + URL Ingestion
+- Context-Aware Responses
+- Persistent Chat History
+- Smart Retrieval Pipeline
+
+---
+
+# 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=VenkateshVaishnav&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VenkateshVaishnav&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VenkateshVaishnav&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+# 📜 Certifications
+
+- Machine Learning Specialization — Stanford Online
+- Data Science — ExcelR Institute
+- Introduction to Python — Infosys Springboard
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+<a href="https://linkedin.com/in/venkatesh-vaishnav-1701m" target="blank">
+<img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="linkedin" height="30" width="40" />
+</a>
+
+<a href="https://github.com/VenkateshVaishnav" target="blank">
+<img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" height="30" width="40" />
+</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=VenkateshVaishnav&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+</p>
+
+---
+
+<h3 align="center">⭐ Building AI Systems That Solve Real Problems ⭐</h3>
