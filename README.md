@@ -1,139 +1,124 @@
-<h1 align="center">Hi 👋, I'm Venkatesh Vaishnav</h1>
-<h3 align="center">Machine Learning Engineer | Generative AI & RAG Developer</h3>
+# Hi 👋, I'm Venkatesh Vaishnav
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Machine+Learning+Engineer;Generative+AI+Developer;RAG+Systems+Builder;LangChain+%7C+FAISS+%7C+LLMs;Python+Developer&center=true&width=500&height=45">
-</p>
+### AI/ML Engineer | Generative AI Engineer | LLM & RAG Developer | NLP | Agentic AI
+
+I am an **AI/ML Engineer with 2.5 years of experience** building and deploying Machine Learning, Generative AI and NLP applications using Python.
+
+I specialize in building intelligent applications powered by Large Language Models, Retrieval-Augmented Generation (RAG), semantic search, vector databases and multi-agent architectures.
+
+My focus is transforming AI research and prototypes into practical, scalable and production-ready applications.
 
 ---
 
 ## 🚀 About Me
 
-- 🔭 Currently building **Generative AI & RAG Applications**
-- 🧠 Interested in **LLMs, Semantic Search, Multi-Agent AI Systems**
-- 💡 Skilled in **Python, LangChain, FAISS, HuggingFace, Streamlit**
-- 📊 Experience with **Time-Series Forecasting & ML Pipelines**
-- 🌱 Currently learning:
-  - Advanced Machine Learning
-  - MLOps
-  - FastAPI
-  - Docker
-  - PyTorch
-  - CI/CD for ML
-- 📍 Pune, Maharashtra
-- 📫 Reach me at: **vaishnavvenkatesh300@gmail.com**
+- 💼 Working as a Machine Learning Engineer at **Anutham Technology**.
+- 🧠 Experienced in Generative AI, LLMs, RAG and Agentic AI.
+- 🔍 Building intelligent applications using LangChain and LangGraph.
+- ⚡ Experienced in developing REST APIs using FastAPI.
+- 🗄️ Working with FAISS, ChromaDB and vector embeddings.
+- ☁️ Exploring cloud deployment and MLOps with AWS, Docker and MLflow.
+- 📍 Based in Pune, Maharashtra, India.
+- 📫 Reach me at: **venkateshvaishnav25@gmail.com**
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,docker,git,github,vscode,mysql,firebase" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,fastapi,docker,aws,git,github,vscode,postgres,firebase,linux" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,fastapi,flask,streamlit" />
-</p>
+## 🛠️ Technical Skills
+
+### Programming & Data Science
+Python | SQL | Pandas | NumPy | Data Analysis | EDA
+
+### Generative AI & LLMs
+Generative AI | LLMs | RAG | Agentic AI | Multi-Agent Systems | Prompt Engineering | Semantic Search | Vector Embeddings | LLM Evaluation
+
+### Frameworks & AI Tools
+LangChain | LangGraph | Hugging Face | Sentence Transformers | Llama | Groq API | Ollama
+
+### Vector Databases
+FAISS | ChromaDB
+
+### Machine Learning & NLP
+Scikit-learn | Supervised Learning | Regression | Classification | NLP | Feature Engineering | Model Evaluation
+
+### Backend & Application Development
+FastAPI | REST APIs | Streamlit
+
+### MLOps & Cloud
+Docker | MLflow | AWS EC2 | AWS S3 | GitHub Actions | CI/CD | Git | GitHub
 
 ---
 
-# 🤖 AI / ML Expertise
+## 💻 Featured Projects
 
-- Machine Learning
-- Generative AI
-- Retrieval-Augmented Generation (RAG)
-- Semantic Search
-- Prompt Engineering
-- Time-Series Forecasting
-- Feature Engineering
-- Model Evaluation
-- Data Cleaning & EDA
-- Cross Validation
+### 🤖 Autonomous AI Research Assistant
+**Multi-Agent RAG System**
 
----
+- Built a multi-agent research assistant using LangGraph, ChromaDB and RAG.
+- Implemented Planner, Retriever, Analyst and Critic agents.
+- Processed 100+ pages of PDF and web content into searchable knowledge.
+- Developed FastAPI backend and Streamlit frontend.
+- Integrated local LLM inference using Ollama.
+- Used MLflow and Docker for experiment tracking and deployment.
 
-# 🚀 Featured Projects
+**Tech Stack:** Python, FastAPI, LangGraph, ChromaDB, Sentence Transformers, Ollama, Streamlit, MLflow, Docker.
 
-## 🧠 Resume Job Matcher
-> AI-powered Resume & Job Matching System using RAG + LLMs
+### 📄 Resume Job Matcher
+**RAG-Based Semantic Matching System**
 
-### Tech Used:
-- Python
-- FAISS
-- LangChain
-- Sentence Transformers
-- Groq API
-- Streamlit
+- Developed an AI-powered resume and job description matching application.
+- Implemented semantic search using FAISS and Sentence Transformers.
+- Integrated Llama LLMs through Groq API.
+- Evaluated 50+ resumes and job descriptions.
+- Generated explainable match scores from 0–100.
 
-### Features:
-- Semantic Resume Matching
-- AI Match Score
-- Intelligent Skill Extraction
-- Real-Time Recommendation System
+**Tech Stack:** Python, FAISS, LangChain, Groq API, Llama, Sentence Transformers, Streamlit.
 
 ---
 
-## 📚 Autonomous AI Research Assistant
-> Multi-Agent RAG System for intelligent document analysis
+## 💼 Professional Experience
 
-### Tech Used:
-- LangChain
-- FAISS
-- Ollama
-- HuggingFace
-- Streamlit
+**Machine Learning Engineer | Anutham Technology**
 
-### Features:
-- Multi-Agent Architecture
-- PDF + URL Ingestion
-- Context-Aware Responses
-- Persistent Chat History
-- Smart Retrieval Pipeline
+June 2024 – Present
+
+- Developing Machine Learning and Generative AI applications.
+- Building end-to-end RAG pipelines and semantic retrieval systems.
+- Developing REST APIs using FastAPI.
+- Implementing vector search using FAISS and ChromaDB.
+- Evaluating and optimizing LLM outputs and retrieval quality.
+- Using Docker, MLflow and Git-based workflows for deployment.
 
 ---
 
-# 📈 GitHub Stats
+## 🎓 Education
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VenkateshVaishnav&show_icons=true&theme=tokyonight" />
-</p>
+**Master of Computer Applications (MCA) – Data Science**  
+MGM University | 2023 – 2025
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VenkateshVaishnav&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VenkateshVaishnav&layout=compact&theme=tokyonight" />
-</p>
+**Bachelor of Computer Applications (BCA)**  
+BAMU University | 2020 – 2023
 
 ---
 
-# 📜 Certifications
+## 📜 Certifications
 
-- Machine Learning Specialization — Stanford Online
-- Data Science — ExcelR Institute
-- Introduction to Python — Infosys Springboard
-
----
-
-# 🌐 Connect With Me
-
-<p align="left">
-<a href="https://linkedin.com/in/venkatesh-vaishnav-1701m" target="blank">
-<img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="linkedin" height="30" width="40" />
-</a>
-
-<a href="https://github.com/VenkateshVaishnav" target="blank">
-<img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" height="30" width="40" />
-</a>
-</p>
+- Machine Learning Specialization – Stanford Online (DeepLearning.AI)
+- Data Science – ExcelR Institute
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VenkateshVaishnav&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/venkatesh-vaishnav-1701m/)
+- 📧 Email: venkateshvaishnav25@gmail.com
+- 💻 GitHub: [VenkateshVaishnav](https://github.com/VenkateshVaishnav)
 
 ---
 
-<h3 align="center">⭐ Building AI Systems That Solve Real Problems ⭐</h3>
+⭐ *Building intelligent systems, one project at a time.*
