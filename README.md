@@ -1,294 +1,229 @@
-\<div align="center">
+<div align="center">
 
 # VENKATESH VAISHNAV
 
-### PYTHON DEVELOPER | DJANGO | FLASK | FASTAPI | BACKEND ENGINEERING
+### PYTHON BACKEND DEVELOPER
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Scalable+Backend+Applications;Developing+Secure+REST+APIs;Engineering+Database-Driven+Solutions;Automating+Business+Processes+With+Python;Deploying+Applications+With+Docker+%26+AWS](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=Building+Scalable+Backend+Applications;Developing+Secure+REST+APIs;Engineering+Database-Driven+Solutions;Automating+Business+Processes+With+Python;Deploying+Applications+With+Docker+%26+AWS)" />
+**Django · Flask · FastAPI · REST APIs · PostgreSQL · AWS**
 
-\<br/>
+<br>
 
-\<a href="[https://www.linkedin.com/in/venkatesh-vaishnav-1701m/](https://www.linkedin.com/in/venkatesh-vaishnav-1701m/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:venkateshvaishnav25\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/VenkateshVaishnav](https://github.com/VenkateshVaishnav)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkatesh-vaishnav-1701m/)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:venkateshvaishnav25@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/VenkateshVaishnav)
 
-\<br/>\<br/>
+<br>
 
-\<img src="[https://komarev.com/ghpvc/?username=VenkateshVaishnav&label=PROFILE+VIEWS&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=VenkateshVaishnav\&label=PROFILE+VIEWS\&color=0e75b6\&style=flat)" />
+<img src="https://komarev.com/ghpvc/?username=VenkateshVaishnav&style=flat-square&color=2563eb&label=PROFILE+VIEWS" />
 
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## `01` — PROFILE
 
-I'm a **Python Developer with 3+ years of experience** building backend applications, REST APIs and database-driven solutions for web and mobile applications.
+I'm a **Python Developer with 3+ years of experience** specializing in backend engineering, API development, and scalable web application architecture.
 
-My primary expertise lies in Python backend development using Django, Django REST Framework, Flask and FastAPI.
+I build backend systems using **Python, Django, Flask, and FastAPI**, with a focus on clean code, database performance, secure authentication, and reliable integrations.
 
-I have hands-on experience designing scalable APIs, optimizing relational databases, implementing authentication systems, integrating third-party services and building asynchronous task-processing workflows using Celery and Redis.
+My experience covers the complete backend development lifecycle:
 
-I also work with Docker and AWS for application deployment, PyTest for software testing, and Git-based workflows for collaborative development.
+- Designing and developing RESTful APIs.
+- Building database-driven applications.
+- Implementing authentication and authorization.
+- Integrating third-party services and payment gateways.
+- Developing asynchronous processing systems with Celery and Redis.
+- Automating business workflows using Python.
+- Containerizing and deploying applications using Docker and AWS.
+- Testing, debugging, and maintaining production applications.
 
-I enjoy solving backend engineering challenges and building reliable, maintainable applications.
-
-```python
-class VenkateshVaishnav:
-
-    def __init__(self):
-        self.role = "Python Developer"
-        self.experience = "3+ Years"
-        self.location = "Pune, India"
-
-        self.languages = [
-            "Python",
-            "SQL",
-            "JavaScript"
-        ]
-
-        self.frameworks = [
-            "Django",
-            "Django REST Framework",
-            "Flask",
-            "FastAPI"
-        ]
-
-        self.databases = [
-            "PostgreSQL",
-            "MySQL",
-            "MongoDB",
-            "Redis"
-        ]
-
-        self.backend_tools = [
-            "Celery",
-            "SQLAlchemy",
-            "JWT",
-            "Swagger"
-        ]
-
-        self.devops = [
-            "Docker",
-            "AWS",
-            "Jenkins",
-            "GitHub Actions"
-        ]
-
-    def say_hello(self):
-        return "Let's build something scalable!"
-```
+**Currently interested in:** Python Backend Engineering · Distributed Systems · API Architecture · Cloud Deployment.
 
 ---
 
-## ⚡ Technical Skills
+## `02` — TECHNOLOGY STACK
 
-### Programming Languages
+<div align="center">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,js,html,css](https://skillicons.dev/icons?i=python,java,js,html,css)" />
-\</p>
+### LANGUAGES
 
-### Backend Development & Frameworks
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=django,flask,fastapi](https://skillicons.dev/icons?i=django,flask,fastapi)" />
-\</p>
+<br><br>
 
-**Core Expertise:**
+### BACKEND FRAMEWORKS
 
-- Python 3 & Object-Oriented Programming
-- Django REST Framework (DRF)
-- RESTful API Design & Development
-- Authentication & Authorization
-- JWT Authentication & OAuth2
-- Microservices Architecture
-- API Integration & Payment Gateways
-- Middleware, Serializers & Pagination
+<img src="https://skillicons.dev/icons?i=django,flask,fastapi" />
 
-### Databases & Data Management
+<br><br>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)" />
-\</p>
+### DATABASES & STORAGE
 
-**Core Expertise:**
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
 
-- PostgreSQL & MySQL
-- MongoDB & Redis
-- Django ORM & SQLAlchemy
-- Database Design & Schema Migrations
-- Query Optimization & Indexing
-- Database Transactions
-- Caching Strategies
+<br><br>
 
-### Background Processing & Automation
+### CLOUD & DEVOPS
 
-\<p>
-\<img src="[https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white](https://img.shields.io/badge/Celery-37814A?style=for-the-badge\&logo=celery\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-\</p>
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,jenkins,githubactions" />
 
-- Asynchronous Task Processing
-- Redis Task Queues
-- Cron Jobs & Task Scheduling
-- Python Scripting & Automation
-- Excel & CSV Automation
-- Web Scraping
-- BeautifulSoup & Selenium
+<br><br>
 
-### DevOps, Cloud & Deployment
+### DEVELOPMENT TOOLS
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=docker,aws,linux,nginx,jenkins,githubactions,git,github](https://skillicons.dev/icons?i=docker,aws,linux,nginx,jenkins,githubactions,git,github)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 
-**Core Expertise:**
+</div>
 
-- Docker & Docker Compose
-- AWS EC2, S3, RDS & IAM
-- Nginx & Gunicorn
-- Linux (Ubuntu)
-- CI/CD Pipelines
-- Jenkins & GitHub Actions
-- Git & GitHub Workflows
+### Backend Engineering
 
-### Testing & Development Tools
-
-\<p> \<img src="[https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge\&logo=swagger\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge\&logo=jira\&logoColor=white)"/> \</p>
-
-- PyTest & Unittest
-- Unit & Integration Testing
-- Test-Driven Development
-- API Testing & Debugging
-- Root Cause Analysis
-- Code Reviews
-- Agile & Scrum
+| Domain | Technologies |
+|:---|:---|
+| Programming | Python 3, SQL, JavaScript |
+| Frameworks | Django, Django REST Framework, Flask, FastAPI |
+| API Development | REST APIs, JWT, OAuth2, Swagger, OpenAPI |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis |
+| ORM | Django ORM, SQLAlchemy |
+| Background Processing | Celery, Redis, Cron Jobs |
+| Automation | Pandas, NumPy, Selenium, BeautifulSoup |
+| Testing | PyTest, Unittest, Integration Testing |
+| Deployment | Docker, AWS EC2, S3, RDS, Nginx, Gunicorn |
+| CI/CD | Jenkins, GitHub Actions |
+| Collaboration | Git, GitHub, Jira, Agile/Scrum |
 
 ---
 
-## 🚀 Featured Projects
+## `03` — SELECTED PROJECTS
+
+<div align="center">
+
+### BACKEND SYSTEMS & APPLICATION DEVELOPMENT
+
+</div>
 
 ### 01. Order & Inventory Management System
 
-**Django REST Framework | PostgreSQL | Redis | Celery | AWS**
+`DJANGO` `DRF` `POSTGRESQL` `REDIS` `CELERY` `AWS`
 
-A backend application designed to manage retail products, inventory, orders and invoices through a centralized REST API.
+A centralized backend application for managing retail products, inventory, customer orders, and invoices.
 
-**Key Features**
+**Architecture & Implementation**
 
-- Developed REST APIs for user authentication, products, stock, cart, orders and invoices.
-- Implemented Role-Based Access Control (RBAC) for administrators, managers and customers.
+- Built REST APIs for authentication, products, stock, cart, orders, and invoices.
+- Implemented Role-Based Access Control (RBAC).
 - Designed relational database schemas using PostgreSQL and Django ORM.
-- Implemented search, filtering and pagination for large datasets.
-- Optimized database queries and indexing for improved performance.
-- Integrated Celery and Redis for asynchronous email notifications and invoice PDF generation.
-- Documented APIs using Swagger.
-- Implemented automated testing with PyTest.
-- Deployed using Docker on AWS EC2 with Nginx and Gunicorn.
+- Implemented filtering, search, pagination, and database indexing.
+- Integrated Celery and Redis for asynchronous email notifications and invoice generation.
+- Created API documentation using Swagger.
+- Implemented automated endpoint testing with PyTest.
+- Deployed using Docker, AWS EC2, Nginx, and Gunicorn.
 
-**Technology Stack**
+**Core Components**
 
-`Python` `Django` `Django REST Framework` `PostgreSQL` `Redis` `Celery` `Docker` `AWS EC2` `Nginx` `Gunicorn` `Swagger` `PyTest`
+`Django REST Framework` → `PostgreSQL` → `Redis/Celery` → `Docker` → `AWS EC2`
 
 ---
 
 ### 02. Payment & Notification Service
 
-**FastAPI | MySQL | JWT | Pydantic | PyTest**
+`FASTAPI` `PYTHON` `MYSQL` `JWT` `PYTEST`
 
-A standalone backend service designed to integrate payment gateways, maintain transaction records and automate customer notifications.
+A standalone backend service for payment gateway integration, transaction tracking, and automated customer notifications.
 
-**Key Features**
+**Architecture & Implementation**
 
-- Developed REST APIs using FastAPI for payment processing.
+- Developed REST endpoints using FastAPI.
 - Integrated third-party payment gateway services.
-- Implemented JWT-based endpoint authentication.
-- Used Pydantic for request validation.
-- Implemented retry handling and detailed logging for failed payments.
-- Stored payment requests and responses in MySQL for transaction tracking.
-- Managed application secrets using environment variables.
+- Implemented JWT authentication and Pydantic validation.
+- Added retry handling and detailed logging for failed transactions.
+- Stored payment requests and responses in MySQL.
+- Managed credentials using environment variables.
 - Configured separate development and production settings.
-- Tested endpoints using Postman and PyTest.
-- Published Swagger API documentation for integration with other services.
+- Tested APIs using Postman and PyTest.
+- Published interactive Swagger documentation.
 
-**Technology Stack**
+**Core Components**
 
-`Python` `FastAPI` `MySQL` `JWT` `Pydantic` `Postman` `PyTest` `Swagger` `Git`
-
----
-
-## 💼 Professional Experience
-
-### Python Developer | Codereach Software Pvt. Ltd.
-
-**November 2023 – Present**
-
-Working on backend development for client web applications, focusing on Python, Django, Flask, FastAPI and database-driven systems.
-
-**Key Responsibilities**
-
-- Develop and maintain backend modules using Django and Flask.
-- Design secure REST APIs using Django REST Framework and FastAPI.
-- Implement JWT authentication, authorization and input validation.
-- Design and optimize PostgreSQL and MySQL databases.
-- Integrate payment gateways, email services, SMS services and external APIs.
-- Implement asynchronous background processing using Celery and Redis.
-- Automate data processing, reporting and Excel operations using Python and Pandas.
-- Write unit and integration tests using PyTest.
-- Participate in code reviews and collaborative Git workflows.
-- Troubleshoot production issues through logging and root cause analysis.
-- Collaborate with developers, testers and product owners in Agile environments.
+`FastAPI` → `JWT/Pydantic` → `Payment Gateway` → `MySQL` → `PyTest`
 
 ---
 
-## 🎓 Education
+## `04` — PROFESSIONAL EXPERIENCE
+
+### Python Developer
+**Codereach Software Pvt. Ltd.**
+
+`NOV 2023 — PRESENT`
+
+Working on backend development for client web applications, building API-driven solutions and database-backed business applications.
+
+**Responsibilities & Contributions**
+
+- Backend development using Python, Django, and Flask.
+- REST API development using Django REST Framework and FastAPI.
+- Secure authentication and authorization using JWT.
+- Database design and optimization using PostgreSQL and MySQL.
+- Integration of payment gateways, email, SMS, and external APIs.
+- Asynchronous task processing using Celery and Redis.
+- Python-based data processing and Excel automation.
+- Unit and integration testing using PyTest.
+- Production debugging, logging, and root cause analysis.
+- Collaborative development using Git, pull requests, and Agile workflows.
+
+---
+
+## `05` — ENGINEERING PRINCIPLES
+
+| Principle | Approach |
+|:---|:---|
+| Code Quality | Maintainable, reusable and structured Python code |
+| API Design | Secure, documented and consistent REST APIs |
+| Performance | Database indexing, query optimization and caching |
+| Scalability | Asynchronous processing and modular backend architecture |
+| Reliability | Input validation, error handling, logging and testing |
+| Deployment | Containerization and cloud-based infrastructure |
+| Collaboration | Git workflows, code reviews and Agile development |
+
+---
+
+## `06` — EDUCATION & CERTIFICATIONS
 
 **Bachelor of Computer Applications (BCA)**
 
-Dr. Babasaheb Ambedkar Marathwada University (BAMU)
-
+Dr. Babasaheb Ambedkar Marathwada University (BAMU)  
 2020 – 2023
 
----
-
-## 📜 Certifications
+**Certifications**
 
 - Machine Learning Specialization — Stanford Online (DeepLearning.AI)
 - Data Science — ExcelR Institute
 
 ---
 
-## 📊 GitHub Analytics
+## `07` — GITHUB STATISTICS
 
-\<div align="center">
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=VenkateshVaishnav&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=VenkateshVaishnav\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VenkateshVaishnav&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VenkateshVaishnav&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=VenkateshVaishnav\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VenkateshVaishnav&layout=compact&theme=github_dark&hide_border=true" />
 
-\<br/>\<br/>
+<br><br>
 
-\<img src="[https://streak-stats.demolab.com?user=VenkateshVaishnav&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=VenkateshVaishnav\&theme=tokyonight\&hide_border=true)" />
+<img src="https://streak-stats.demolab.com?user=VenkateshVaishnav&theme=github-dark-blue&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### 💡 Engineering Reliable Backends. Building Scalable Applications.
+### LET'S BUILD SOMETHING GREAT.
 
-**Code. Build. Test. Deploy. Repeat.**
+**Backend Engineering · Python Development · Scalable Systems**
 
-\<br/>
+<br>
 
-⭐ Feel free to explore my repositories and connect with me!
+[Connect on LinkedIn](https://www.linkedin.com/in/venkatesh-vaishnav-1701m/) &nbsp;·&nbsp; [Explore My Repositories](https://github.com/VenkateshVaishnav) &nbsp;·&nbsp; [Get in Touch](mailto:venkateshvaishnav25@gmail.com)
 
-\</div>
+</div>
