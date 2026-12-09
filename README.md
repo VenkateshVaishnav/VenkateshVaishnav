@@ -1,184 +1,260 @@
-<div align="center">
+\<div align="center">
 
 # VENKATESH VAISHNAV
 
-### AI/ML ENGINEER · GENERATIVE AI · LLMs · AGENTIC AI
+### PYTHON DEVELOPER | DJANGO | FLASK | FASTAPI | BACKEND ENGINEERING
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Applications;Developing+RAG+%26+Multi-Agent+Systems;Turning+Ideas+Into+Production-Ready+AI;Exploring+the+Future+of+Generative+AI" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Scalable+Backend+Applications;Developing+Secure+REST+APIs;Engineering+Database-Driven+Solutions;Automating+Business+Processes+With+Python;Deploying+Applications+With+Docker+%26+AWS](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=Building+Scalable+Backend+Applications;Developing+Secure+REST+APIs;Engineering+Database-Driven+Solutions;Automating+Business+Processes+With+Python;Deploying+Applications+With+Docker+%26+AWS)" />
 
-<br/>
+\<br/>
 
-<a href="https://www.linkedin.com/in/venkatesh-vaishnav-1701m/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:venkateshvaishnav25@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/VenkateshVaishnav">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://www.linkedin.com/in/venkatesh-vaishnav-1701m/](https://www.linkedin.com/in/venkatesh-vaishnav-1701m/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="mailto\:venkateshvaishnav25\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/VenkateshVaishnav](https://github.com/VenkateshVaishnav)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=VenkateshVaishnav&label=PROFILE+VIEWS&color=0e75b6&style=flat" />
+\<img src="[https://komarev.com/ghpvc/?username=VenkateshVaishnav&label=PROFILE+VIEWS&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=VenkateshVaishnav\&label=PROFILE+VIEWS\&color=0e75b6\&style=flat)" />
 
-</div>
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm an **AI/ML Engineer with 2.5 years of experience** building Machine Learning, Generative AI and NLP applications using Python.
+I'm a **Python Developer with 3+ years of experience** building backend applications, REST APIs and database-driven solutions for web and mobile applications.
 
-My primary focus is developing intelligent systems powered by Large Language Models, Retrieval-Augmented Generation (RAG), semantic search and multi-agent architectures.
+My primary expertise lies in Python backend development using Django, Django REST Framework, Flask and FastAPI.
 
-I enjoy working across the entire AI development lifecycle — from experimentation and model development to API integration, deployment and optimization.
+I have hands-on experience designing scalable APIs, optimizing relational databases, implementing authentication systems, integrating third-party services and building asynchronous task-processing workflows using Celery and Redis.
+
+I also work with Docker and AWS for application deployment, PyTest for software testing, and Git-based workflows for collaborative development.
+
+I enjoy solving backend engineering challenges and building reliable, maintainable applications.
 
 ```python
 class VenkateshVaishnav:
 
     def __init__(self):
-        self.role = "AI/ML Engineer"
-        self.experience = "2.5+ Years"
+        self.role = "Python Developer"
+        self.experience = "3+ Years"
         self.location = "Pune, India"
 
-        self.specialization = [
-            "Generative AI",
-            "Large Language Models",
-            "Retrieval-Augmented Generation",
-            "Agentic AI",
-            "Natural Language Processing"
+        self.languages = [
+            "Python",
+            "SQL",
+            "JavaScript"
         ]
 
         self.frameworks = [
-            "LangChain",
-            "LangGraph",
-            "FastAPI",
-            "Hugging Face"
+            "Django",
+            "Django REST Framework",
+            "Flask",
+            "FastAPI"
         ]
 
-        self.current_focus = [
-            "Advanced RAG Systems",
-            "Multi-Agent Architectures",
-            "MLOps",
-            "Cloud Deployment"
+        self.databases = [
+            "PostgreSQL",
+            "MySQL",
+            "MongoDB",
+            "Redis"
+        ]
+
+        self.backend_tools = [
+            "Celery",
+            "SQLAlchemy",
+            "JWT",
+            "Swagger"
+        ]
+
+        self.devops = [
+            "Docker",
+            "AWS",
+            "Jenkins",
+            "GitHub Actions"
         ]
 
     def say_hello(self):
-        return "Let's build something intelligent!"
+        return "Let's build something scalable!"
 ```
 
 ---
 
-## ⚡ Technical Arsenal
+## ⚡ Technical Skills
 
-### Programming & Data Science
+### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,sql" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,js,html,css](https://skillicons.dev/icons?i=python,java,js,html,css)" />
+\</p>
 
-### AI, Machine Learning & Deep Learning
+### Backend Development & Frameworks
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=django,flask,fastapi](https://skillicons.dev/icons?i=django,flask,fastapi)" />
+\</p>
 
-### Generative AI & LLM Ecosystem
+**Core Expertise:**
 
-<p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-202020?style=for-the-badge&logo=langgraph&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge&logo=groq&logoColor=white"/>
-</p>
+- Python 3 & Object-Oriented Programming
+- Django REST Framework (DRF)
+- RESTful API Design & Development
+- Authentication & Authorization
+- JWT Authentication & OAuth2
+- Microservices Architecture
+- API Integration & Payment Gateways
+- Middleware, Serializers & Pagination
 
-### Vector Databases & Search
+### Databases & Data Management
 
-<p>
-<img src="https://img.shields.io/badge/FAISS-Vector_Search-005571?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ChromaDB-Vector_Database-FF6F61?style=for-the-badge"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)" />
+\</p>
 
-### Backend & Application Development
+**Core Expertise:**
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,streamlit" />
-</p>
+- PostgreSQL & MySQL
+- MongoDB & Redis
+- Django ORM & SQLAlchemy
+- Database Design & Schema Migrations
+- Query Optimization & Indexing
+- Database Transactions
+- Caching Strategies
 
-### MLOps, Cloud & DevOps
+### Background Processing & Automation
 
-<p>
-<img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,githubactions" />
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white](https://img.shields.io/badge/Celery-37814A?style=for-the-badge\&logo=celery\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\</p>
+
+- Asynchronous Task Processing
+- Redis Task Queues
+- Cron Jobs & Task Scheduling
+- Python Scripting & Automation
+- Excel & CSV Automation
+- Web Scraping
+- BeautifulSoup & Selenium
+
+### DevOps, Cloud & Deployment
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=docker,aws,linux,nginx,jenkins,githubactions,git,github](https://skillicons.dev/icons?i=docker,aws,linux,nginx,jenkins,githubactions,git,github)" />
+\</p>
+
+**Core Expertise:**
+
+- Docker & Docker Compose
+- AWS EC2, S3, RDS & IAM
+- Nginx & Gunicorn
+- Linux (Ubuntu)
+- CI/CD Pipelines
+- Jenkins & GitHub Actions
+- Git & GitHub Workflows
+
+### Testing & Development Tools
+
+\<p> \<img src="[https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge\&logo=swagger\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge\&logo=jira\&logoColor=white)"/> \</p>
+
+- PyTest & Unittest
+- Unit & Integration Testing
+- Test-Driven Development
+- API Testing & Debugging
+- Root Cause Analysis
+- Code Reviews
+- Agile & Scrum
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. Autonomous AI Research Assistant
+### 01. Order & Inventory Management System
 
-**Multi-Agent RAG Architecture**
+**Django REST Framework | PostgreSQL | Redis | Celery | AWS**
 
-An intelligent research assistant designed to transform documents and web content into searchable knowledge using Retrieval-Augmented Generation and multi-agent orchestration.
+A backend application designed to manage retail products, inventory, orders and invoices through a centralized REST API.
 
 **Key Features**
-- Multi-agent architecture using LangGraph.
-- Planner, Retriever, Analyst and Critic agents.
-- Document ingestion and semantic retrieval.
-- Local LLM inference using Ollama.
-- FastAPI backend and Streamlit interface.
-- Experiment tracking with MLflow.
+
+- Developed REST APIs for user authentication, products, stock, cart, orders and invoices.
+- Implemented Role-Based Access Control (RBAC) for administrators, managers and customers.
+- Designed relational database schemas using PostgreSQL and Django ORM.
+- Implemented search, filtering and pagination for large datasets.
+- Optimized database queries and indexing for improved performance.
+- Integrated Celery and Redis for asynchronous email notifications and invoice PDF generation.
+- Documented APIs using Swagger.
+- Implemented automated testing with PyTest.
+- Deployed using Docker on AWS EC2 with Nginx and Gunicorn.
 
 **Technology Stack**
 
-`Python` `FastAPI` `LangGraph` `ChromaDB` `Sentence Transformers` `Ollama` `Streamlit` `MLflow` `Docker`
+`Python` `Django` `Django REST Framework` `PostgreSQL` `Redis` `Celery` `Docker` `AWS EC2` `Nginx` `Gunicorn` `Swagger` `PyTest`
 
 ---
 
-### 02. Resume Job Matcher
+### 02. Payment & Notification Service
 
-**RAG-Based Semantic Matching System**
+**FastAPI | MySQL | JWT | Pydantic | PyTest**
 
-An AI-powered application that evaluates resumes against job descriptions using semantic search, vector embeddings and Large Language Models.
+A standalone backend service designed to integrate payment gateways, maintain transaction records and automate customer notifications.
 
 **Key Features**
-- Semantic similarity using FAISS.
-- Resume and job description analysis.
-- Rule-based skill extraction.
-- Llama integration through Groq API.
-- Explainable match scores from 0–100.
-- Interactive Streamlit application.
+
+- Developed REST APIs using FastAPI for payment processing.
+- Integrated third-party payment gateway services.
+- Implemented JWT-based endpoint authentication.
+- Used Pydantic for request validation.
+- Implemented retry handling and detailed logging for failed payments.
+- Stored payment requests and responses in MySQL for transaction tracking.
+- Managed application secrets using environment variables.
+- Configured separate development and production settings.
+- Tested endpoints using Postman and PyTest.
+- Published Swagger API documentation for integration with other services.
 
 **Technology Stack**
 
-`Python` `FAISS` `LangChain` `Groq API` `Llama` `Sentence Transformers` `Streamlit`
+`Python` `FastAPI` `MySQL` `JWT` `Pydantic` `Postman` `PyTest` `Swagger` `Git`
 
 ---
 
 ## 💼 Professional Experience
 
-**Machine Learning Engineer — Anutham Technology**
+### Python Developer | Codereach Software Pvt. Ltd.
 
-`June 2024 – Present`
+**November 2023 – Present**
 
-- Design and develop Machine Learning and Generative AI applications using Python.
-- Build end-to-end RAG pipelines covering ingestion, chunking, embeddings and semantic retrieval.
-- Develop REST APIs using FastAPI and interactive Streamlit applications.
-- Implement vector search using FAISS and ChromaDB.
-- Evaluate LLM outputs and optimize retrieval quality and prompt engineering.
-- Use Docker, MLflow and Git-based workflows for reproducibility and deployment.
+Working on backend development for client web applications, focusing on Python, Django, Flask, FastAPI and database-driven systems.
+
+**Key Responsibilities**
+
+- Develop and maintain backend modules using Django and Flask.
+- Design secure REST APIs using Django REST Framework and FastAPI.
+- Implement JWT authentication, authorization and input validation.
+- Design and optimize PostgreSQL and MySQL databases.
+- Integrate payment gateways, email services, SMS services and external APIs.
+- Implement asynchronous background processing using Celery and Redis.
+- Automate data processing, reporting and Excel operations using Python and Pandas.
+- Write unit and integration tests using PyTest.
+- Participate in code reviews and collaborative Git workflows.
+- Troubleshoot production issues through logging and root cause analysis.
+- Collaborate with developers, testers and product owners in Agile environments.
 
 ---
 
 ## 🎓 Education
 
-**Master of Computer Applications (MCA)**  
-Data Science | MGM University | 2023–2025
+**Bachelor of Computer Applications (BCA)**
 
-**Bachelor of Computer Applications (BCA)**  
-BAMU University | 2020–2023
+Dr. Babasaheb Ambedkar Marathwada University (BAMU)
+
+2020 – 2023
 
 ---
 
@@ -191,24 +267,28 @@ BAMU University | 2020–2023
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=VenkateshVaishnav&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=VenkateshVaishnav&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=VenkateshVaishnav\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VenkateshVaishnav&layout=compact&theme=tokyonight&hide_border=true"/>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VenkateshVaishnav&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=VenkateshVaishnav\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
-<br/>
+\<br/>\<br/>
 
-<img src="https://streak-stats.demolab.com?user=VenkateshVaishnav&theme=tokyonight&hide_border=true" />
+\<img src="[https://streak-stats.demolab.com?user=VenkateshVaishnav&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=VenkateshVaishnav\&theme=tokyonight\&hide_border=true)" />
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### 💡 Building Intelligent Systems. Creating Real-World Impact.
+### 💡 Engineering Reliable Backends. Building Scalable Applications.
 
-**Always learning. Always building. Always exploring AI.**
+**Code. Build. Test. Deploy. Repeat.**
 
-</div>
+\<br/>
+
+⭐ Feel free to explore my repositories and connect with me!
+
+\</div>
